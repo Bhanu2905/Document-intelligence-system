@@ -1,6 +1,6 @@
 
 
-> ### 🚀 Complete AI System Design And Infrastructure Bootcamp · Krish Naik Academy
+> ### 🚀 Complete AI System Design And Infrastructure.
 
 > - **You'll learn:** spec-driven AI development, AI coding agents, multi-agent systems with MCP and A2A, inference engineering (vLLM, SGLang, quantization, caching), AI infrastructure on AWS, GCP and Azure with Docker, Kubernetes and Terraform, and production RAG, voice AI, observability, security and evaluation
 ---
