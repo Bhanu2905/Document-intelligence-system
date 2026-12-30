@@ -1,17 +1,8 @@
 
 
 > ### 🚀 Complete AI System Design And Infrastructure Bootcamp · Krish Naik Academy
-> Build, deploy and scale production-ready AI systems, from architecture to cloud.
->
-> - **Mentors:** Mayank Aggarwal and Sourangshu Paul
-> - **Starts:** 10 January 2027 · Saturdays and Sundays, 8–11 pm IST · live online + recordings
-> - **Program:** 6.5 months (28 weeks) · 56 live sessions · 4 core modules + 6 production projects · intermediate to advanced
-> - **You'll learn:** spec-driven AI development, AI coding agents, multi-agent systems with MCP and A2A, inference engineering (vLLM, SGLang, quantization, caching), AI infrastructure on AWS, GCP and Azure with Docker, Kubernetes and Terraform, and production RAG, voice AI, observability, security and evaluation
->
-> **** and use the coupon code **`Mayank`** for an extra **15% off**.
->
-> 📺 Like this project? **[Subscribe to my YouTube channel](https://www.youtube.com/@tech.mayankagg)** for more AI system design, agents and Claude Code tutorials.
 
+> - **You'll learn:** spec-driven AI development, AI coding agents, multi-agent systems with MCP and A2A, inference engineering (vLLM, SGLang, quantization, caching), AI infrastructure on AWS, GCP and Azure with Docker, Kubernetes and Terraform, and production RAG, voice AI, observability, security and evaluation
 ---
 
 # Document Intelligence System
