@@ -1,2 +1,2 @@
 # Document-intelligence-system
-Business invoice normal 
+Complete document intelligence system for the company
